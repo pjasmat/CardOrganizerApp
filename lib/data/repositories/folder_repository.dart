@@ -30,7 +30,6 @@ class FolderRepository {
 
   Future<int> deleteFolder(int id) async {
     final db = await _db;
-    // Optionally also nullify cards.folderId or delete cards of this folder—your call:
     await db.update('cards', {'folderId': null}, where: 'folderId = ?', whereArgs: [id]);
     return db.delete('folders', where: 'id = ?', whereArgs: [id]);
   }

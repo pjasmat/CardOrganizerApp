@@ -61,7 +61,7 @@ class _FoldersScreenState extends State<FoldersScreen> {
                         await _folderRepo.updatePreviewImageFromFirstCard(folder.id!);
                         _refresh();
                       },
-                      onDelete: null, // enable if you want bonus delete
+                      onDelete: null,
                     );
                   },
                 );

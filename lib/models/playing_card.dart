@@ -1,10 +1,10 @@
 class PlayingCard {
   final int? id;
-  final String name;      // e.g., "Ace", "2", ..., "King"
-  final String suit;      // "Hearts", "Spades", "Diamonds", "Clubs"
-  final String imageUrl;  // using URL for simplicity
-  final String? imageBytes; // optional base64 if you do the bonus
-  final int? folderId;    // FK -> folders.id
+  final String name;      
+  final String suit;      
+  final String imageUrl;  
+  final String? imageBytes;
+  final int? folderId;    
   final DateTime createdAt;
 
   PlayingCard({

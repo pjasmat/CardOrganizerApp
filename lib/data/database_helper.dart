@@ -8,8 +8,7 @@ class DatabaseHelper {
 
   static const _dbName = 'card_organizer.db';
 
-  /// Bump this during development to rebuild and re-seed the DB.
-  /// For production, implement a proper migration instead of dropping tables.
+
   static const _dbVersion = 2;
 
   Database? _db;
